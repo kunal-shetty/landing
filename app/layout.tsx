@@ -21,7 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'CodeX — AI-Assisted UI Generation from Wireframe, Code & Prompt',
+  title: 'Promptify — AI-Assisted UI Generation from Wireframe, Code & Prompt',
   description: 'Generate CMS-bound React sections from wireframes, JSX code, or natural-language prompts. Diff-aware generation engine that preserves live content across regenerations.',
   generator: 'v0.app',
 }

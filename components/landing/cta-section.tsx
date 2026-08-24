@@ -57,17 +57,20 @@ export function CtaSection() {
                 </h2>
 
                 <p className="text-xl text-muted-foreground mb-12 leading-relaxed max-w-xl">
-                  Upload a wireframe, paste code, or describe what you need. 
-                  CodeX generates CMS-ready React sections in under 60 seconds.
+                  Upload a wireframe, paste code, or describe what you need.
+                  Promptify generates CMS-ready React sections in under 60 seconds.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-start gap-4">
                   <Button
+                    asChild
                     size="lg"
                     className="bg-foreground hover:bg-foreground/90 text-background px-8 h-14 text-base rounded-full group"
                   >
-                    Open Generator Studio
-                    <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                    <a href="http://localhost:3000">
+                      Open Generator Studio
+                      <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                    </a>
                   </Button>
                   <Button
                     size="lg"
@@ -79,7 +82,7 @@ export function CtaSection() {
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-8 font-mono">
-                  Smart India Hackathon 2026 — Team CodeX (T19)
+                  Smart India Hackathon 2026 — Team Promptify
                 </p>
               </div>
 
